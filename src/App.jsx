@@ -1,12 +1,13 @@
 
+import './App.css'
 import DigitalClock from './DigitalClock.jsx'
-function App() {
-  
 
+function App() {
   return (
-    <>
-    <DigitalClock/>
-    </>
+    <main className="app-shell">
+      <DigitalClock />
+      <p className="app-credit">Built with React · Updates every second</p>
+    </main>
   )
 }
 
